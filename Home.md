@@ -1,5 +1,5 @@
 # **Welcome to the Indian_classical_music_generation_using_LSTM_and_RNN wiki!**
-# ** Generating Indian classical music with LSTM or RNN and incorporating visuals for playability involves a bit of complexity. Here's a simplified outline of how you could approach it using Python with libraries like TensorFlow/Keras for the model and libraries like Music21 and Matplotlib for visualization:**
+** Generating Indian classical music with LSTM or RNN and incorporating visuals for playability involves a bit of complexity. Here's a simplified outline of how you could approach it using Python with libraries like TensorFlow/Keras for the model and libraries like Music21 and Matplotlib for visualization:**
 
 ![](https://tse4.mm.bing.net/th?id=OIP.2cnl7G2kvTfwl5dIoeUhAAHaD4&pid=Api&P=0&h=180)
 
